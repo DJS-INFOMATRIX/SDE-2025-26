@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+    <p id="para">this is my paragraph</p>
+
+    <div id="box" class="h-20 w-20 border border-black" onmouseenter="onmouse()" onmouseleave="onmouseo()" onky></div>
+
+
+
+    <!-- <div class="border border-black h-20 w-20 " id="h" onmouseenter="onmouse()" onmouseleave="onmouseo()"></div> -->
+</body>
+
+
+<script>
+
+    const stud = {
+        name: "Swarnim",
+        age: "19"
+    }
+
+    console.log(stud["name"])
+    console.log(stud.name)
+
+    stud.department = "CSE"
+    console.log(stud)
+
+    const para = document.getElementById("para").innerText
+    console.log(para)
+
+    function onmouse() {
+        const box = document.getElementById("box");
+        box.style.backgroundColor = "red";
+        box.classList.add("rounded-full")
+    }
+
+    function onmouseo() {
+        const box = document.getElementById("box");
+        box.style.backgroundColor = "white";
+        box.classList.remove("rounded-full")
+    }
+
+    // document.addEventListener("keydown",function clck(){
+    //     console.log("key is pressed")
+    // })
+
+    document.addEventListener('keypress', function (event) {
+        console.log('Key pressed:', event.key);
+    });
+
+
+    try {
+        const a = [1, 2, 3, 4]
+        const val = a[5]
+    }
+    catch (err) {
+        console.log("error is there")
+    }
+
+
+
+
+
+</script>
+
+</html>

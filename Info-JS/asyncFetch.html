@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <img src="" alt="img" id="dogImage"> -->
+
+    <!-- async await  -->
+    <!-- <img src="" alt="image" id="dogImage"> -->
+    <!-- <script>
+
+
+        
+
+
+        async function fetchTodo() {
+            try {
+                const response = await fetch("https://jsonplaceholder.typicode.com/todos/1");
+                const data = await response.json();
+                console.log(data);
+            } catch (error) {
+                console.error("Error:", error);
+            }
+        }
+        fetchTodo();
+
+        fetch('https://api.github.com/users/octocat')
+            .then(response => {
+                if (!response.ok) throw new Error('Network error');
+                return response.json();
+            })
+            .then(user => {
+                console.log('GitHub User:', user);
+            })
+            .catch(error => {
+                console.error('Fetch error:', error);
+            });
+
+        function fetchDogImage() {
+            try {
+                const response = fetch('https://dog.ceo/api/breeds/image/random');
+                if (!response.ok) throw new Error('Network error');
+                const data = response.json();
+                console.log('Random Dog Image URL:', data.message);
+            } catch (error) {
+                console.error('Error fetching dog image:', error);
+            }
+        }
+        fetchDogImage();
+    </script> -->
+    <script>
+        // function fetchDogImage() {
+        //     try {
+        //         const response = fetch('https://dog.ceo/api/breeds/image/random');
+        //         if (!response.ok) throw new Error('Network error');
+        //         const data = response.json();
+        //         console.log('Random Dog Image URL:', data.message);
+        //     } catch (error) {
+        //         console.error('Error fetching dog image:', error);
+        //     }
+        // }
+        // fetchDogImage();
+
+            
+
+        // async function fetchDogImage() {
+        //     try {
+        //         const response = await fetch('https://dog.ceo/api/breeds/image/random');
+        //         if (!response.ok) throw new Error('Network error');
+        //         const data = await response.json();
+        //         console.log('Random Dog Image URL:', data.message);
+        //         return data;
+        //     } catch (error) {
+        //         console.error('Error fetching dog image:', error);
+        //     }
+        // }
+
+        // fetchDogImage();
+        // const imgElement = document.getElementById('dogImage');
+        // fetchDogImage().then((data) => {
+        //     imgElement.src = data.message;
+        // });
+    </script>
+    <script>
+
+        // async function fetchDog(){
+        //     try{
+        //         const response = await fetch("https://dog.ceo/api/breeds/image/random");
+        //         if(!response.ok) throw new Error("Network error");
+        //         const data = await response.json();
+        //         console.log("Random Dog Image URL:",data.message);
+        //         return data;
+        //     }
+        //     catch(err){
+        //         console.log(err)
+        //     }
+        // }
+        // // fetchDog();
+
+        // const img = document.getElementById("dogImage");
+        // fetchDog().then((data)=>{
+        //     img.src = data.message;
+        // })
+        
+        // async function fetchTodo(){
+        //     try{
+        //         const response =await fetch("https://jsonplaceholder.typicode.com/todos?_limit=20");
+        //         console.log(response.status);
+        //         if(!response.ok) throw new Error("Network error");
+        //         const todo = await response.json();
+        //         console.log(todo);
+        //     } catch (error) {
+        //         console.error("Error fetching todo:", error);
+        //     }
+        // }
+        // fetchTodo();
+        
+        // for (let i=1 ; i <= 20 ; i++){
+        //     fetch(`https://jsonplaceholder.typicode.com/todos/${i}`)
+        //     .then(response=>response.json())
+        //     .then(data=>console.log(data))
+        // }
+
+
+        async function fetchGit(){
+            try{
+                const response = await fetch("https://api.github.com/users/swarnim0129/repos");
+                console.log(response.status)
+                if(!response.ok) throw new Error("Network error");
+                const user = await response.json();
+                console.log("GitHub User:",user);
+            } catch (error) {
+                console.error("Error fetching GitHub user:", error);
+            }
+        }
+        fetchGit();
+        
+
+    </script>
+</body>
+
+</html>
